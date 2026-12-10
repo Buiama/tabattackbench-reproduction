@@ -1,0 +1,13 @@
+# virtual environment and IDE
+venv/
+.venv/
+.idea/
+# Python caches
+__pycache__/
+*.pyc
+# data (downloaded by download_data.py) and trained weights (re-created by train_models.py)
+data/raw/
+results/models/
+# folder created by run_all.py --quick
+quick_check/
+*.part
